@@ -2,9 +2,9 @@
 markdown: kramdown
 
 # URL of the Site
-url: ''
+url: https://Alisonportfolio.github.io
 # Base URL of the Site (i.e., Name of the Repository in which the Site is hosted)
-baseurl: 
+baseurl: AlisonCG1
 
 # Title of the Site
 title: My Data Science Portfolio
@@ -21,13 +21,13 @@ favicon-url:
 heroimage: https://www.pexels.com/photo/majestic-mountain-peaks-at-sunrise-28539583/
 # Social Media and Contact
 # If you don't want to use any icon, you can leave them blank.
-email: alisoncg"outlook.com
+email: alisoncg@outlook.com
 facebook_username: #thedevslot
 twitter_username: itsalatingirl
 instagram_username: #thedevslot
 linkedin_username: alison-cordoba
 github_username:  AlisonCG1
-youtube_channel_id:
+youtube_channel_id: /
 reddit_username: /
 behance_username: /
 dribbble_username: /
