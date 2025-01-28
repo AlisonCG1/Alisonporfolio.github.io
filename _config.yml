@@ -2,7 +2,7 @@
 markdown: kramdown
 
 # URL of the Site
-url: https://Alisonportfolio.github.io
+url: https://Alisonportfolio.github.io/
 # Base URL of the Site (i.e., Name of the Repository in which the Site is hosted)
 baseurl: Alisonportfolio.github.io
 
