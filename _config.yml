@@ -16,7 +16,7 @@ site-image: "/assets/images/logo.png"
 # Keywords of the Site
 site-keywords: Data Science, Python, R, SQL
 # URL for the Image of custom Favicon
-favicon-url:
+favicon-url: "/assets/images/logo.png"
 
 # URL of the Image of Custom Hero Image (i.e., the image in the background of the very first section of the Homepage)
 heroimage: "/assets/images/meta.jpg"
