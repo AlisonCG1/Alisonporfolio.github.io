@@ -4,7 +4,7 @@ markdown: kramdown
 # URL of the Site
 url: ''
 # Base URL of the Site (i.e., Name of the Repository in which the Site is hosted)
-baseurl:
+baseurl: Alisonporfolio.github.io
 
 # Title of the Site
 title: My Data Science Portfolio
@@ -18,30 +18,29 @@ site-keywords: Data Science, Python, R, SQL
 favicon-url:
 
 # URL of the Image of Custom Hero Image (i.e., the image in the background of the very first section of the Homepage)
-heroimage: https://images.pexels.com/photos/220444/pexels-photo-220444.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-
+heroimage: https://www.pexels.com/photo/majestic-mountain-peaks-at-sunrise-28539583/
 # Social Media and Contact
 # If you don't want to use any icon, you can leave them blank.
 email: alisoncg"outlook.com
-facebook_username: thedevslot
-twitter_username: thedevslot
-instagram_username: thedevslot
+facebook_username: #thedevslot
+twitter_username: itsalatingirl
+instagram_username: #thedevslot
 linkedin_username: alison-cordoba
 github_username:  AlisonCG1
-youtube_channel_id: 
+youtube_channel_id:
 reddit_username: /
 behance_username: /
 dribbble_username: /
 spotify_username: /
 
 # Google Analytics
-google-analytics: UA-163806439-1
+google-analytics: #UA-163806439-1
 
 # Disqus
-disqus-shortname: thedevslot
+disqus-shortname: #thedevslot
 
 # Name of the Author
-author-name: TheDevsLot
+author-name: Alison Cordoba Giraldo
 # URL for the Image of the Author
 author-image: https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png
 # 60 Words About the Author
