@@ -12,7 +12,7 @@ title: My Data Science Portfolio
 # Description of the Site
 description: Welcome to my space, here I share a little about me and my ideas...
 # URL of Image of the Site
-site-image: "/assets/images/logo.jpg"
+site-image: "/assets/images/logo.png"
 # Keywords of the Site
 site-keywords: Data Science, Python, R, SQL
 # URL for the Image of custom Favicon
