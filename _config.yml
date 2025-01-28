@@ -8,9 +8,9 @@ baseurl: ""
 
 
 # Title of the Site
-title: My Data Science Portfolio
+title: My DS Portfolio
 # Description of the Site
-description: Welcome to my space, here I share a little about me and my ideas...
+description: Welcome to my space, here to share ideas, projects and a little about me. 
 # URL of Image of the Site
 site-image: "/assets/images/logo.png"
 # Keywords of the Site
@@ -27,7 +27,7 @@ facebook_username: #thedevslot
 twitter_username: itsalatingirl
 instagram_username: #thedevslot
 linkedin_username: alison-cordoba
-github_username:  AlisonCG1
+github_username: AlisonCG1
 youtube_channel_id: /
 reddit_username: /
 behance_username: /
