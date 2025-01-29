@@ -1,39 +1,52 @@
 <section class="hero is-fullheight has-text-centered" id="contact">
     <div class="hero-body">
         <div class="container">
-          {% unless site.github_username == '' %}
-     <a href="http://www.github.com/{{ site.github_username }}" target="_blank"
-        class="has-text-black">
-         <i class="fab fa-github"></i> All my projects
-     </a>
-     {% endunless %}
+            <div class="columns is-centered">
+                {% unless site.github_username == '' %}
+                <div class="column is-narrow">
+                    <a href="http://www.github.com/{{ site.github_username }}" target="_blank"
+                        class="has-text-black is-size-3">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                {% endunless %}
 
-     {% unless site.linkedin_username == '' %}
-     <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank"
-        class="has-text-black">
-         <i class="fab fa-linkedin"></i> Let's Connect
-     </a>
-     {% endunless %}
+                {% unless site.linkedin_username == '' %}
+                <div class="column is-narrow">
+                    <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank"
+                        class="has-text-black is-size-3">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                {% endunless %}
+            </div>
 
-     {% unless site.email == '' %}
-     <a id="contact-button" href="mailto:{{ site.email }}"
-        class="button is-rounded is-uppercase has-text-weight-normal is-black is-outlined has-text-weight-semibold column is-two-fifths"
-        target="_blank">
-         <i class="fas fa-envelope"></i> Send me an Email
-     </a>
-     {% endunless %}
+            {% unless site.email == '' %}
+            <div class="columns is-centered">
+                <div class="column is-half">
+                    <a id="contact-button" href="mailto:{{ site.email }}"
+                        class="button is-rounded is-uppercase has-text-weight-normal is-black is-outlined has-text-weight-semibold column is-full"
+                        target="_blank">
+                        <i class="fas fa-envelope"></i> Send me an Email
+                    </a>
+                </div>
+            </div>
+            {% endunless %}
 
-     {% unless site.twitter_username == '' %}
-     <a id="contact-button" href="https://www.twitter.com/intent/tweet?screen_name={{ site.twitter_username }}"
-        class="button is-rounded is-uppercase has-text-weight-normal is-black is-outlined has-text-weight-semibold column is-two-fifths"
-        target="_blank">
-         <i class="fab fa-twitter"></i> Tweet me
-     </a>
-     {% endunless %}
-            <hr>
-            <h3 class="is-size-5 is-uppercase has-text-weight-semibold has-text-black is-marginless">
-                Let's Talk!
-            </h3>
+            {% unless site.twitter_username == '' %}
+            <div class="columns is-centered">
+                <div class="column is-half">
+                    <a id="contact-button" href="https://www.twitter.com/intent/tweet?screen_name={{ site.twitter_username }}"
+                        class="button is-rounded is-uppercase has-text-weight-normal is-black is-outlined has-text-weight-semibold column is-full"
+                        target="_blank">
+                        <i class="fab fa-twitter"></i> Tweet me on Twitter
+                    </a>
+                </div>
+            </div>
+            {% endunless %}
+        </div>
+    </div>
+</section>
             <div class="column is-full is-size-3">
                 {% unless site.facebook_username == %}
                 <a href="http://www.facebook.com/{{site.facebook_username}}" target="_blank" class="has-text-black"><i class="fab fa-facebook"></i></a>
