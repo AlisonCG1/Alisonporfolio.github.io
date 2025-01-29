@@ -10,7 +10,7 @@ baseurl: ""
 # Title of the Site
 title: My DS Portfolio
 # Description of the Site
-description: Welcome to my space, here to share ideas, projects and a little about me. 
+description: Welcome to my space, here to share ideas, projects and a little about me.
 # URL of Image of the Site
 site-image: "/assets/images/logo.png"
 # Keywords of the Site
@@ -26,8 +26,8 @@ email: alisoncg@outlook.com
 facebook_username: #thedevslot
 twitter_username: itsalatingirl
 instagram_username: #thedevslot
-linkedin_username: alison-cordoba
-github_username: AlisonCG1
+linkedin_username: alison-cordoba/
+github_username: AlisonCG1/
 youtube_channel_id: /
 reddit_username: /
 behance_username: /
@@ -45,7 +45,7 @@ author-name: Alison Cordoba Giraldo
 # URL for the Image of the Author
 author-image: "/assets/images/me.jpg"
 # 60 Words About the Author
-author-about: Nice to meet you!
+author-about: Hey, Nice to meet you! I'm a certified data scientist with interest in visualization and machine learning.
 # URL to the Author's Profile (i.e., Github, Twitter, Stackoverflow, etc)
 author-url: https://github.com/AlisonCG1
 
