@@ -26,8 +26,8 @@ email: alisoncg@outlook.com
 facebook_username: #thedevslot
 twitter_username: itsalatingirl
 instagram_username: #thedevslot
-linkedin_username: alison-cordoba/
-github_username: AlisonCG1/
+linkedin_username: https://www.linkedin.com/in/alison-cordoba/
+github_username: https://www.github.com/AlisonCG1/
 youtube_channel_id: /
 reddit_username: /
 behance_username: /
@@ -45,7 +45,7 @@ author-name: Alison Cordoba Giraldo
 # URL for the Image of the Author
 author-image: "/assets/images/me.jpg"
 # 60 Words About the Author
-author-about: Hey, Nice to meet you! I'm a certified data scientist with interest in visualization and machine learning.
+author-about: Hey, Nice to meet you! I'm a certified data scientist with interest in data visualization and machine learning.
 # URL to the Author's Profile (i.e., Github, Twitter, Stackoverflow, etc)
 author-url: https://github.com/AlisonCG1
 
