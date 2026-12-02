@@ -3,7 +3,7 @@ GEM
   specs:
     addressable (2.8.7)
       public_suffix (>= 2.0.2, < 7.0)
-    backports (3.15.0)
+    backports (3.25.0)
     base64 (0.2.0)
     bigdecimal (3.1.9)
     colorator (1.1.0)
@@ -134,7 +134,6 @@ PLATFORMS
   x86_64-darwin
 
 DEPENDENCIES
-  backports (~> 3.15.0)
   jekyll
   jekyll-admin (= 0.9.0)
   jekyll-feed

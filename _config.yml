@@ -2,32 +2,32 @@
 markdown: kramdown
 
 # URL of the Site
-url: https://Alisonporfolio.github.io/
+url: https://alisoncg1.github.io
 # Base URL of the Site (i.e., Name of the Repository in which the Site is hosted)
-baseurl: ""
+baseurl: "/Alisonporfolio.github.io"
 
 
 # Title of the Site
-title: My DS Portfolio
+title: Alison Cordoba · Data Engineer
 # Description of the Site
-description: Welcome to my space, here to share ideas, projects and a little about me.
+description: I design and automate data platforms, from raw sources to governed, tested models.
 # URL of Image of the Site
-site-image: "/assets/images/logo.png"
+site-image: assets/images/meta.gif
 # Keywords of the Site
-site-keywords: Data Science, Python, R, SQL
+site-keywords: Data Engineer, Analytics Engineer, Data Architecture, dbt, Snowflake, Airflow, Dagster, Python, SQL
 # URL for the Image of custom Favicon
-favicon-url: "/assets/images/logo.png"
+favicon-url:
 
 # URL of the Image of Custom Hero Image (i.e., the image in the background of the very first section of the Homepage)
-heroimage: "/assets/images/meta.jpg"
+heroimage: assets/images/meta.gif
 # Social Media and Contact
 # If you don't want to use any icon, you can leave them blank.
 email: alisoncg@outlook.com
 facebook_username: #thedevslot
-twitter_username: itsalatingirl
+twitter_username:
 instagram_username: #thedevslot
 linkedin_username: alison-cordoba
-github_username: AlisonCG1
+github_username:  AlisonCG1
 youtube_channel_id: /
 reddit_username: /
 behance_username: /
@@ -38,14 +38,14 @@ spotify_username: /
 google-analytics: #UA-163806439-1
 
 # Disqus
-disqus-shortname: #thedevslot
+disqus-shortname: ""
 
 # Name of the Author
 author-name: Alison Cordoba Giraldo
 # URL for the Image of the Author
-author-image: "/assets/images/me.jpg"
+author-image: https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png
 # 60 Words About the Author
-author-about: Hey, Nice to meet you! I'm a certified data scientist with interest in data visualization and machine learning.
+author-about: "Data engineer specializing in data architecture, automation and data management. As the first and only data engineer at a growth-marketing agency, I own the stack end to end: Snowflake, dbt, n8n, Terraform, FastAPI and Streamlit. My background in marketing and operations helps me design around the business questions. Open to remote Data Engineer and Analytics Engineer roles."
 # URL to the Author's Profile (i.e., Github, Twitter, Stackoverflow, etc)
 author-url: https://github.com/AlisonCG1
 

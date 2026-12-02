@@ -1,0 +1,29 @@
+<section class="section has-text-centered" id="featured">
+  <div class="container">
+    <p class="subtitle is-uppercase has-text-weight-medium has-text-grey">Featured projects</p>
+    <h2 class="title is-3">Data architecture · Automation · Data management</h2>
+    <div class="columns is-centered is-multiline" style="margin-top: 2.5rem;">
+      {% for project in site.data.projects %}
+      {% if project.featured %}
+      <div class="column is-one-third-desktop is-half-tablet" id="project-card">
+        {% if project.link contains '://' %}<a href="{{project.link}}" target="_blank" rel="noopener">{% else %}<a href="{{project.link | relative_url}}">{% endif %}
+          <div class="has-background-black card">
+            <figure class="image is-3by1" style="background-image: url({% if project.image contains '://' %}{{project.image}}{% else %}{{project.image | relative_url}}{% endif %}); background-size: cover; background-position: center;"></figure>
+            <div class="card-content has-text-left">
+              <h3 class="title has-text-white is-size-4">{{ project.name }}</h3>
+              <p class="has-text-white has-text-weight-light">{{ project.description }}</p>
+              <p class="has-text-grey-light is-size-7 is-uppercase" style="margin-top: .75rem;">{{ project.stack }}</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      {% endif %}
+      {% endfor %}
+    </div>
+    <div class="buttons is-centered">
+      <a href="{{ '/resume/' | relative_url }}" class="button is-black is-rounded is-uppercase">Resume</a>
+      <a href="{{ '/project' | relative_url }}" class="button is-black is-outlined is-rounded is-uppercase">All projects</a>
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener" class="button is-black is-outlined is-rounded is-uppercase">GitHub</a>
+    </div>
+  </div>
+</section>
